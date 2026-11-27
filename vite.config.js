@@ -20,7 +20,8 @@ export default defineConfig({
             input: {
                 main: 'index.html',
                 admin: 'admin.html',
-                post: 'post.html'
+                post: 'post.html',
+                services: 'services.html'
             }
         }
     }

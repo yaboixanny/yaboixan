@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             const article = document.createElement('article'); article.className = 'post-card';
             const link = document.createElement('a'); link.href = `/${post.slug}/`;
             const image = document.createElement('img'); image.src = post.image; image.alt = post.imageAlt || post.title; image.loading = 'lazy';
-            image.addEventListener('error', () => { image.src = '/images/europe.webp'; image.alt = 'A landscape in Europe'; }, { once: true });
+            image.addEventListener('error', () => { image.hidden = true; }, { once: true });
             link.appendChild(image);
             const meta = document.createElement('span'); meta.className = 'post-meta'; meta.textContent = post.category;
             const heading = document.createElement('h3'); const title = document.createElement('a'); title.href = link.href; title.textContent = post.title; heading.appendChild(title);
