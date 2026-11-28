@@ -3,9 +3,43 @@
     <!-- Home Page -->
     <url>
         <loc>https://yaboixan.com/</loc>
-        <lastmod>2026-11-27</lastmod>
+        <lastmod>2026-11-28</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
+    </url>
+    <url><loc>https://yaboixan.com/about/</loc></url>
+    <url><loc>https://yaboixan.com/bed-and-breakfast-marketing/</loc></url>
+    <url><loc>https://yaboixan.com/blog/hotel-marketing-agency-vs-consultant/</loc></url>
+    <url><loc>https://yaboixan.com/blog/hotel-marketing-ideas/</loc></url>
+    <url><loc>https://yaboixan.com/blog/hotel-marketing-plan-template/</loc></url>
+    <url><loc>https://yaboixan.com/blog/how-to-market-a-bed-and-breakfast/</loc></url>
+    <url><loc>https://yaboixan.com/blog/how-to-market-a-tour-company/</loc></url>
+    <url><loc>https://yaboixan.com/blog/increase-direct-bookings/</loc></url>
+    <url><loc>https://yaboixan.com/blog/what-does-a-hotel-marketing-consultant-do/</loc></url>
+    <url><loc>https://yaboixan.com/book-a-call/</loc></url>
+    <url><loc>https://yaboixan.com/campground-glamping-marketing/</loc></url>
+    <url><loc>https://yaboixan.com/case-studies/</loc></url>
+    <url><loc>https://yaboixan.com/destination-tourism-marketing/</loc></url>
+    <url><loc>https://yaboixan.com/hospitality-marketing/</loc></url>
+    <url><loc>https://yaboixan.com/hotel-branding/</loc></url>
+    <url><loc>https://yaboixan.com/hotel-digital-marketing/</loc></url>
+    <url><loc>https://yaboixan.com/hotel-google-ads/</loc></url>
+    <url><loc>https://yaboixan.com/hotel-marketing-consulting/</loc></url>
+    <url><loc>https://yaboixan.com/hotel-seo/</loc></url>
+    <url><loc>https://yaboixan.com/hotel-social-media-marketing/</loc></url>
+    <url><loc>https://yaboixan.com/hotel-website-direct-bookings/</loc></url>
+    <url><loc>https://yaboixan.com/resort-marketing/</loc></url>
+    <url><loc>https://yaboixan.com/services/</loc></url>
+    <url><loc>https://yaboixan.com/tour-operator-marketing/</loc></url>
+    <url><loc>https://yaboixan.com/travel-agency-marketing/</loc></url>
+    <url><loc>https://yaboixan.com/travel-marketing-consultant/</loc></url>
+    <url><loc>https://yaboixan.com/travel-seo/</loc></url>
+    <url><loc>https://yaboixan.com/vacation-rental-marketing/</loc></url>
+    <url>
+        <loc>https://yaboixan.com/lac-de-charpal-lozere/</loc>
+        <lastmod>2026-11-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
     <url>
         <loc>https://yaboixan.com/les-hermaux-lozere-aubrac/</loc>

@@ -56,6 +56,18 @@ const generateSitemap = () => {
     </url>
 `;
 
+    // Include the standalone consulting and resource pages.
+    const publicDir = path.join(__dirname, "..", "public");
+    const findPages = (dir, prefix = "") => fs.readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+        if (!entry.isDirectory() || entry.name === "images") return [];
+        const relative = `${prefix}/${entry.name}`;
+        const full = path.join(dir, entry.name);
+        return [...(fs.existsSync(path.join(full, "index.html")) ? [relative] : []), ...findPages(full, relative)];
+    });
+    findPages(publicDir).forEach(page => {
+        xml += `    <url><loc>${BASE_URL}${escapeXml(page)}/</loc></url>\n`;
+    });
+
     // Add Blog Posts
     posts.forEach(post => {
         if (post.slug) {
